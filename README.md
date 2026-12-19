@@ -9,8 +9,3 @@ I'm an independent developer and open-source enthusiast.
   - 📦 Repo: [coffeefreehans/githubplay](https://github.com/coffeefreehans/githubplay)
   - 📈 Real-time Star velocity leaderboards, release binaries for macOS/Windows/Linux, and curated AI tools.
 
----
-
-### 🛠️ What I Work With
-- **Frontend / Fullstack**: Next.js, React, TypeScript, Node.js
-- **Backend / Systems**: Python, PostgreSQL, Docker, Linux
